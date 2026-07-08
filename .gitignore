@@ -1,0 +1,14 @@
+# Virtual environment
+.venv/
+
+# PyCharm project files
+.idea/
+
+# Python cache
+__pycache__/
+
+# Embeddings data
+*.pkl
+
+# Detected faces log/output (generated at runtime)
+Detected_Faces.csv

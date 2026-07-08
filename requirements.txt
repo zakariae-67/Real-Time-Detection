@@ -1,0 +1,9 @@
+# Python version: 3.9.13
+# Note: pickle and shutil are part of the Python standard library,
+# so they don't need to be installed via pip and are not listed below.
+
+opencv-python
+Pillow
+numpy
+insightface
+faiss-cpu
